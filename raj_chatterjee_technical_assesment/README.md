@@ -48,7 +48,7 @@ This project is a technical assessment implementation that recreates core functi
 ### 3. Pipeline Validation
 - Backend DAG validation
 - Node and edge counting
-- User-friendly response display
+- User-friendly response display 
 
 ## Getting Started
 
